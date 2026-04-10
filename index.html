@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+
+    <!-- ===== NAV (เดิม) ===== -->
+    <nav class="navbar">
+        <h1 class="logo">Portfolio</h1>
+        <ul>
+            <li class="active"><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Project</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ===== HOME (code เดิมทุกบรรทัด) ===== -->
+    <section class="home" id="home">
+        <div class="home-info">
+            <h1>Pongpawee pongngam</h1>
+            <h2>About me</h2>
+            <p class="about-text">สวัสดีครับ ผมชื่อ <strong>ภูมิ (Pongpawee Pongngam)</strong> เรียนอยู่ชั้นปีที่ 3
+                สาขาวิทยาการคอมพิวเตอร์ คณะวิทยาศาสตร์และเทคโนโลยี มหาวิทยาลัยเทคโนโลยีราชมงคลธัญบุรี</p>
+            <p class="about-text">ผมมีความสนใจด้าน <strong>Full-Stack Web Development</strong>
+                และมีประสบการณ์ทำงานกับทั้ง Frontend และ Backend รวมถึงการออกแบบฐานข้อมูลและ RESTful API</p>
+            <h2>Soft Skills</h2>
+            <ul>
+                <li>การทำงานเป็นทีม (Teamwork)</li>
+                <li>การแก้ปัญหาเฉพาะหน้า (Problem Solving)</li>
+                <li>การสื่อสารและนำเสนอ (Communication)</li>
+                <li>ความรับผิดชอบและตรงต่อเวลา (Responsibility)</li>
+                <li>การเรียนรู้สิ่งใหม่ได้เร็ว (Fast Learner)</li>
+            </ul>
+        </div>
+
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="iam.png">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+        <p class="section-label">Who I Am</p>
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-grid">
+            <div class="about-img-wrap">
+                <div class="about-img-box">
+                    <img src="mypoom.jpg" alt="Pongpawee">
+                </div>
+            </div>
+
+            <div class="about-content">
+                <div class="skills-section">
+                    <h3 class="skills-heading">Technical Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-group">
+                            <p class="skill-group-title">Frontend</p>
+                            <div class="skill-tags">
+                                <span class="skill-tag">HTML5</span>
+                                <span class="skill-tag">CSS3</span>
+                                <span class="skill-tag">JavaScript</span>
+                                <span class="skill-tag">Angular</span>
+                            </div>
+                        </div>
+                        <div class="skill-group">
+                            <p class="skill-group-title">Backend</p>
+                            <div class="skill-tags">
+                                <span class="skill-tag">PHP</span>
+                                <span class="skill-tag">Node.js</span>
+                                <span class="skill-tag">Express.js</span>
+                                <span class="skill-tag">RESTful API</span>
+                            </div>
+                        </div>
+                        <div class="skill-group">
+                            <p class="skill-group-title">Database</p>
+                            <div class="skill-tags">
+                                <span class="skill-tag">MySQL</span>
+                                <span class="skill-tag">PostgreSQL</span>
+                            </div>
+                        </div>
+                        <div class="skill-group">
+                            <p class="skill-group-title">Tools</p>
+                            <div class="skill-tags">
+                                <span class="skill-tag">Git / GitHub</span>
+                                <span class="skill-tag">Docker</span>
+                                <span class="skill-tag">Figma</span>
+                                <span class="skill-tag">VS Code</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="education-section">
+                    <h3 class="skills-heading">Education</h3>
+                    <div class="edu-item">
+                        <div class="edu-dot"></div>
+                        <div>
+                            <p class="edu-degree">Bachelor's Degree in Computer Science</p>
+                            <p class="edu-school">Rajamangala University of Technology Thanyaburi</p>
+                            <p class="edu-meta">Faculty of Science and Technology · GPA 3.30</p>
+                        </div>
+                    </div>
+                    <div class="edu-item">
+                        <div class="edu-dot"></div>
+                        <div>
+                            <p class="edu-degree">High School</p>
+                            <p class="edu-school">Samkhok School</p>
+                            <p class="edu-meta">Sam Khok, Pathum Thani · GPA 3.63</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="projects" id="projects">
+        <p class="section-label">My Work</p>
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card" onclick="openModal('modal1')">
+                <div class="card-banner banner-store">
+                    <svg viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="40" y="50" width="320" height="110" rx="8" fill="#22262f" stroke="#E3E9A0"
+                            stroke-width="1.5" />
+                        <rect x="60" y="68" width="70" height="70" rx="4" fill="#2a2f3a" />
+                        <rect x="150" y="68" width="70" height="70" rx="4" fill="#2a2f3a" />
+                        <rect x="240" y="68" width="70" height="70" rx="4" fill="#2a2f3a" />
+                        <rect x="64" y="72" width="62" height="42" rx="2" fill="#E3E9A0" opacity=".12" />
+                        <rect x="154" y="72" width="62" height="42" rx="2" fill="#E3E9A0" opacity=".12" />
+                        <rect x="244" y="72" width="62" height="42" rx="2" fill="#E3E9A0" opacity=".12" />
+                        <text x="200" y="35" text-anchor="middle" fill="#E3E9A0" font-size="12"
+                            font-family="Poppins,sans-serif" font-weight="600">COMPUTER STORE</text>
+                    </svg>
+                    <span class="card-badge badge-done">✓ Completed</span>
+                </div>
+                <div class="card-body">
+                    <h3>Computer Store Web App</h3>
+                    <p>ระบบร้านค้าออนไลน์ Full-Stack สำหรับขายคอมพิวเตอร์และอุปกรณ์ IT พร้อม Admin Panel, Shopping Cart,
+                        Payment และ Order Tracking</p>
+                    <div class="card-tags">
+                        <span class="card-tag">PHP</span>
+                        <span class="card-tag">MySQL</span>
+                        <span class="card-tag">JavaScript</span>
+                        <span class="card-tag">XAMPP</span>
+                    </div>
+                    <button class="card-btn">ดูรายละเอียด →</button>
+                </div>
+            </div>
+
+            <div class="project-card" onclick="openModal('modal2')">
+                <div class="card-banner banner-learn">
+                    <svg viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="50" y="35" width="300" height="120" rx="8" fill="#22262f" stroke="#948979"
+                            stroke-width="1.5" />
+                        <!-- bookshelf rows -->
+                        <rect x="68" y="55" width="30" height="70" rx="3" fill="#948979" opacity=".5" />
+                        <rect x="102" y="65" width="22" height="60" rx="3" fill="#E3E9A0" opacity=".3" />
+                        <rect x="128" y="50" width="28" height="75" rx="3" fill="#948979" opacity=".35" />
+                        <rect x="160" y="60" width="20" height="65" rx="3" fill="#E3E9A0" opacity=".4" />
+                        <rect x="184" y="55" width="26" height="70" rx="3" fill="#948979" opacity=".25" />
+                        <rect x="214" y="68" width="24" height="57" rx="3" fill="#E3E9A0" opacity=".2" />
+                        <rect x="242" y="52" width="30" height="73" rx="3" fill="#948979" opacity=".45" />
+                        <rect x="276" y="62" width="22" height="63" rx="3" fill="#E3E9A0" opacity=".3" />
+                        <!-- shelf line -->
+                        <rect x="55" y="128" width="290" height="4" rx="2" fill="#948979" opacity=".4" />
+                        <text x="200" y="24" text-anchor="middle" fill="#c4b5a5" font-size="11"
+                            font-family="sans-serif">LIBRARY MANAGEMENT</text>
+                    </svg>
+                    <span class="card-badge badge-done">✓ Completed</span>
+                </div>
+                <div class="card-body">
+                    <h3>Library Management System</h3>
+                    <p>ระบบจัดการห้องสมุดสำหรับการยืม-คืนหนังสือ จัดการสมาชิก และค้นหาหนังสือ พัฒนาด้วย Full-Stack</p>
+                    <div class="card-tags">
+                        <span class="card-tag">Node.js</span>
+                        <span class="card-tag">Express.js</span>
+                        <span class="card-tag">PostgreSQL</span>
+                        <span class="card-tag">REST API</span>
+                        <span class="card-tag">Angular</span>
+                    </div>
+                    <button class="card-btn">ดูรายละเอียด →</button>
+                </div>
+            </div>
+
+            <div class="project-card" onclick="openModal('modal3')">
+                <div class="card-banner banner-food">
+                    <svg viewBox="0 0 400 180" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="145" y="18" width="110" height="150" rx="16" fill="#22262f" stroke="#E3E9A0"
+                            stroke-width="1.5" />
+                        <rect x="157" y="34" width="86" height="120" rx="7" fill="#2a2f3a" />
+                        <circle cx="200" cy="42" r="5" fill="#E3E9A0" opacity=".35" />
+                        <text x="200" y="90" text-anchor="middle" font-size="26">🍜</text>
+                        <rect x="167" y="104" width="66" height="8" rx="4" fill="#E3E9A0" opacity=".28" />
+                        <rect x="175" y="118" width="50" height="6" rx="3" fill="#948979" opacity=".28" />
+                        <rect x="167" y="132" width="66" height="18" rx="6" fill="#E3E9A0" opacity=".15"
+                            stroke="#E3E9A0" stroke-width="1" />
+                        <text x="200" y="145" text-anchor="middle" fill="#E3E9A0" font-size="9"
+                            font-family="sans-serif">จองคิว</text>
+                        <text x="200" y="14" text-anchor="middle" fill="#c4b5a5" font-size="11"
+                            font-family="sans-serif">BIG P FOOD</text>
+                    </svg>
+                    <span class="card-badge badge-done">✓ Completed</span>
+                </div>
+                <div class="card-body">
+                    <h3>BIG P FOOD — Queue App</h3>
+                    <p>แอปพลิเคชันจองคิวร้านอาหาร ออกแบบ UI/UX ด้วย Figma เน้น User Experience ที่ใช้งานง่าย
+                        ลดเวลารอและจัดการคิวได้อย่างมีประสิทธิภาพ</p>
+                    <div class="card-tags">
+                        <span class="card-tag">Figma</span>
+                        <span class="card-tag">UI/UX Design</span>
+                        <span class="card-tag">Prototyping</span>
+                    </div>
+                    <button class="card-btn">ดูรายละเอียด →</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <p class="section-label">Get In Touch</p>
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-sub">สนใจโปรเจกต์ร่วมกัน ฝึกงาน หรืออยากพูดคุย ติดต่อมาได้เลยครับ</p>
+
+        <div class="contact-grid">
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <div class="contact-icon"><i class='bx bx-map'></i></div>
+                    <div class="contact-info-text">
+                        <p class="contact-label">Line ID</p>
+                        <p class="contact-value">@pongpoomza</p>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"><i class='bx bx-phone'></i></div>
+                    <div class="contact-info-text">
+                        <p class="contact-label">Phone</p>
+                        <p class="contact-value">086-313-1798</p>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"><i class='bx bx-map'></i></div>
+                    <div class="contact-info-text">
+                        <p class="contact-label">Location</p>
+                        <p class="contact-value">Sam Khok, Pathum Thani 12160</p>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon"><i class='bx bx-buildings'></i></div>
+                    <div class="contact-info-text">
+                        <p class="contact-label">University</p>
+                        <p class="contact-value">RMUTT — Computer Science</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="social-panel">
+                <p class="social-title">Social Media</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/poom.pongpawee" class="social-card" target="_blank"
+                        rel="noopener noreferrer">
+                        <i class='bx bxl-facebook'></i><span>Facebook</span>
+                    </a>
+                    <a href="https://www.instagram.com/pp_m_mz/" class="social-card" target="_blank"
+                        rel="noopener noreferrer">
+                        <i class='bx bxl-instagram'></i><span>Instagram</span>
+                    </a>
+
+                    <a href="mailto:pongpawee.pongngam@gmail.com" class="social-card" title="ส่งอีเมลหาฉัน">
+                        <i class='bx bx-envelope'></i>
+                        <span>pongpawee.pongngam@gmail.com</span>
+                    </a>
+                </div>
+                <div class="status-box">
+                    <div class="status-dot"></div>
+                    <div>
+                        <p class="status-title">Open to Opportunities</p>
+                        <p class="status-sub">พร้อมรับงาน Internship</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <p>© 2025 <span>Pongpawee Pongngam</span> · Computer Science @ RMUTT</p>
+    </footer>
+
+    <!-- ===== MODALS ===== -->
+
+    <div class="modal-overlay" id="modal1" onclick="closeModalOutside(event,'modal1')">
+        <div class="modal">
+            <div class="modal-banner banner-store">
+                <svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+                    <rect x="60" y="35" width="600" height="150" rx="10" fill="#22262f" stroke="#E3E9A0"
+                        stroke-width="1.5" />
+                    <rect x="80" y="55" width="130" height="100" rx="6" fill="#2a2f3a" />
+                    <rect x="230" y="55" width="130" height="100" rx="6" fill="#2a2f3a" />
+                    <rect x="380" y="55" width="130" height="100" rx="6" fill="#2a2f3a" />
+                    <rect x="530" y="55" width="110" height="100" rx="6" fill="#2a2f3a" />
+                    <rect x="85" y="60" width="120" height="60" rx="3" fill="#E3E9A0" opacity=".1" />
+                    <rect x="235" y="60" width="120" height="60" rx="3" fill="#E3E9A0" opacity=".1" />
+                    <rect x="385" y="60" width="120" height="60" rx="3" fill="#E3E9A0" opacity=".1" />
+                    <rect x="535" y="60" width="100" height="60" rx="3" fill="#E3E9A0" opacity=".1" />
+                    <text x="360" y="24" text-anchor="middle" fill="#E3E9A0" font-size="13" font-family="sans-serif"
+                        font-weight="600">COMPUTER STORE WEB APPLICATION</text>
+                </svg>
+                <button class="modal-close" onclick="closeModal('modal1')">✕</button>
+            </div>
+            <div class="modal-body">
+                <h2>Computer Store Web Application</h2>
+                <p class="modal-meta">Full-Stack · PHP · MySQL · XAMPP · 2025</p>
+                <div class="modal-section">
+                    <h4>Overview</h4>
+                    <p>ระบบร้านค้าออนไลน์ครบวงจรสำหรับขายคอมพิวเตอร์และอุปกรณ์ IT พัฒนาด้วย PHP + MySQL ทดสอบบน XAMPP
+                        มีสินค้า 9+ หมวดหมู่ รองรับทั้ง User และ Admin</p>
+                </div>
+                <div class="modal-section">
+                    <h4>Features</h4>
+                    <ul class="modal-list">
+                        <li>Product Listing แยก 9 หมวดหมู่ (CPU, RAM, GPU, Mainboard, Monitor, PSU, Cooler, HDD/SSD,
+                            Case)</li>
+                        <li>User Authentication — Register / Login / Logout / Profile Management</li>
+                        <li>Shopping Cart และระบบ Add to Cart</li>
+                        <li>Payment System และ Order Tracking</li>
+                        <li>Admin Panel — CRUD Products, Categories, Brands, Users, Orders</li>
+                        <li>ระบบ Search สินค้า และหน้า Promotion</li>
+                        <li>Relational Database ออกแบบด้วย MySQL</li>
+                    </ul>
+                </div>
+                <div class="modal-section">
+                    <h4>Tech Stack</h4>
+                    <div class="modal-tags">
+                        <span class="modal-tag">PHP</span>
+                        <span class="modal-tag">MySQL</span>
+                        <span class="modal-tag">HTML5</span>
+                        <span class="modal-tag">CSS3</span>
+                        <span class="modal-tag">JavaScript</span>
+                        <span class="modal-tag">XAMPP</span>
+                    </div>
+                </div>
+                <div class="modal-section">
+                    <h4>Links</h4>
+                    <a href="https://github.com/Pongpawee123/computer_store.git" target="_blank" class="modal-link">
+                        <i class='bx bxl-github'></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modal2" onclick="closeModalOutside(event,'modal2')">
+        <div class="modal">
+            <div class="modal-banner banner-learn">
+                <svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+                    <rect x="60" y="30" width="600" height="155" rx="10" fill="#22262f" stroke="#948979"
+                        stroke-width="1.5" />
+                    <!-- books -->
+                    <rect x="90" y="55" width="48" height="105" rx="4" fill="#948979" opacity=".5" />
+                    <rect x="143" y="72" width="36" height="88" rx="4" fill="#E3E9A0" opacity=".3" />
+                    <rect x="183" y="48" width="44" height="112" rx="4" fill="#948979" opacity=".35" />
+                    <rect x="231" y="65" width="32" height="95" rx="4" fill="#E3E9A0" opacity=".4" />
+                    <rect x="267" y="55" width="42" height="105" rx="4" fill="#948979" opacity=".25" />
+                    <rect x="313" y="75" width="38" height="85" rx="4" fill="#E3E9A0" opacity=".2" />
+                    <rect x="355" y="50" width="46" height="110" rx="4" fill="#948979" opacity=".45" />
+                    <rect x="405" y="65" width="34" height="95" rx="4" fill="#E3E9A0" opacity=".3" />
+                    <rect x="443" y="55" width="40" height="105" rx="4" fill="#948979" opacity=".4" />
+                    <rect x="487" y="70" width="36" height="90" rx="4" fill="#E3E9A0" opacity=".25" />
+                    <rect x="527" y="52" width="44" height="108" rx="4" fill="#948979" opacity=".35" />
+                    <rect x="575" y="68" width="30" height="92" rx="4" fill="#E3E9A0" opacity=".3" />
+                    <!-- shelf -->
+                    <rect x="65" y="163" width="590" height="6" rx="3" fill="#948979" opacity=".45" />
+                    <text x="360" y="20" text-anchor="middle" fill="#c4b5a5" font-size="13" font-family="sans-serif"
+                        font-weight="600">LIBRARY MANAGEMENT SYSTEM</text>
+                </svg>
+                <button class="modal-close" onclick="closeModal('modal2')">✕</button>
+            </div>
+            <div class="modal-body">
+                <h2>Library Management System</h2>
+                <p class="modal-meta">Full-Stack · Node.js · Express.js · PostgreSQL · 2025</p>
+                <div class="modal-section">
+                    <h4>Overview</h4>
+                    <p>ระบบจัดการห้องสมุดครบวงจร รองรับการยืม-คืนหนังสือ จัดการสมาชิก และค้นหาหนังสือ พัฒนาด้วย Node.js
+                        + PostgreSQL พร้อม RESTful API</p>
+                </div>
+                <div class="modal-section">
+                    <h4>Features</h4>
+                    <ul class="modal-list">
+                        <li>ระบบยืม-คืนหนังสือ พร้อมติดตามสถานะ</li>
+                        <li>จัดการข้อมูลสมาชิกและบัญชีผู้ใช้</li>
+                        <li>ค้นหาและจัดหมวดหมู่หนังสือ</li>
+                        <li>RESTful API สำหรับ CRUD operations</li>
+                        <li>Database ออกแบบด้วย PostgreSQL</li>
+                    </ul>
+                </div>
+                <div class="modal-section">
+                    <h4>Tech Stack</h4>
+                    <div class="modal-tags">
+                        <span class="modal-tag">Node.js</span>
+                        <span class="modal-tag">Express.js</span>
+                        <span class="modal-tag">PostgreSQL</span>
+                        <span class="modal-tag">RESTful API</span>
+                    </div>
+                </div>
+                <div class="modal-section">
+                    <h4>Links</h4>
+                    <a href="https://github.com/Pongpawee123/library_management.git" target="_blank" class="modal-link">
+                        <i class='bx bxl-github'></i> View on GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modal3" onclick="closeModalOutside(event,'modal3')">
+        <div class="modal">
+            <div class="modal-banner banner-food">
+                <svg viewBox="0 0 720 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+                    <rect x="285" y="18" width="150" height="190" rx="20" fill="#22262f" stroke="#E3E9A0"
+                        stroke-width="1.5" />
+                    <rect x="300" y="36" width="120" height="158" rx="10" fill="#2a2f3a" />
+                    <circle cx="360" cy="46" r="6" fill="#E3E9A0" opacity=".35" />
+                    <text x="360" y="105" text-anchor="middle" font-size="36">🍜</text>
+                    <rect x="310" y="122" width="100" height="10" rx="5" fill="#E3E9A0" opacity=".28" />
+                    <rect x="320" y="140" width="80" height="8" rx="4" fill="#948979" opacity=".28" />
+                    <rect x="308" y="158" width="104" height="26" rx="8" fill="#E3E9A0" opacity=".15" stroke="#E3E9A0"
+                        stroke-width="1" />
+                    <text x="360" y="175" text-anchor="middle" fill="#E3E9A0" font-size="11"
+                        font-family="sans-serif">จองคิวตอนนี้</text>
+                    <text x="360" y="12" text-anchor="middle" fill="#c4b5a5" font-size="12" font-family="sans-serif">BIG
+                        P FOOD — QUEUE APPLICATION</text>
+                </svg>
+                <button class="modal-close" onclick="closeModal('modal3')">✕</button>
+            </div>
+            <div class="modal-body">
+                <h2>BIG P FOOD — Queue App</h2>
+                <p class="modal-meta">UI/UX Design · Figma · 2024</p>
+                <div class="modal-section">
+                    <h4>Overview</h4>
+                    <p>แอปพลิเคชันสำหรับจองคิวร้านอาหาร ออกแบบ UI/UX ด้วย Figma มุ่งเน้นประสบการณ์ผู้ใช้ที่ใช้งานง่าย
+                        ลดเวลารอ และบริหารคิวได้อย่างมีประสิทธิภาพ</p>
+                </div>
+                <div class="modal-section">
+                    <h4>Features</h4>
+                    <ul class="modal-list">
+                        <li>ระบบจองคิวออนไลน์ผ่าน Mobile Application</li>
+                        <li>แจ้งเตือนสถานะคิวแบบ Real-time</li>
+                        <li>หน้าจัดการคิวสำหรับเจ้าของร้าน</li>
+                        <li>ดู Menu และรายละเอียดร้านอาหาร</li>
+                        <li>UI เรียบง่ายสำหรับทุกกลุ่มอายุ</li>
+                        <li>Prototype แบบ Interactive สำหรับ User Testing</li>
+                    </ul>
+                </div>
+                <div class="modal-section">
+                    <h4>Tools</h4>
+                    <div class="modal-tags">
+                        <span class="modal-tag">Figma</span>
+                        <span class="modal-tag">UI Design</span>
+                        <span class="modal-tag">UX Research</span>
+                        <span class="modal-tag">Prototyping</span>
+                        <span class="modal-tag">User Flow</span>
+                    </div>
+                </div>
+                <div class="modal-section">
+                    <h4>Links</h4>
+                    <a href="https://www.figma.com/proto/BeS4cCJPAix7qQvfoKxttq/BIG-P-FOOD--FINAL-?node-id=1-25966&t=zl5l0PRp5WWSNYOr-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A25966&show-proto-sidebar=1"
+                        target="_blank" class="modal-link modal-link-figma">
+                        <i class='bx bxl-figma'></i> View Figma Prototype
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
